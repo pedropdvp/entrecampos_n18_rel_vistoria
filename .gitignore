@@ -1,0 +1,7 @@
+# Repositório público: só entra o que está listado aqui
+*
+!.gitignore
+!README.md
+!vercel.json
+!Dashboard_Vistoria_Fachadas_Entrecampos_18.html
+!fotos_rel_vistoria_EntreC_n18.rar
